@@ -1,0 +1,20 @@
+# Compiler and dependency outputs
+/build/
+/node_modules/
+/dist/
+/src/math.css
+*.xcuserstate
+DerivedData/
+
+# Local files
+.DS_Store
+._*
+.env
+.env.*
+*.log
+*.p12
+*.mobileprovision
+*.app/
+*.zip
+*.dmg
+*.xcarchive/

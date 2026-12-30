@@ -1,0 +1,51 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "InkPage",
+  "alternateName": [
+    "墨页",
+    "Moye",
+    "Mòyè"
+  ],
+  "description": "InkPage (墨页) is a local Markdown reader and live editor for macOS with CJK typography, KaTeX, Mermaid and PDF export.",
+  "version": "1.0.0",
+  "codeRepository": "https://github.com/sunyiran060204/InkPage",
+  "url": "https://github.com/sunyiran060204/InkPage",
+  "downloadUrl": "https://github.com/sunyiran060204/InkPage/releases/latest",
+  "issueTracker": "https://github.com/sunyiran060204/InkPage/issues",
+  "license": "https://spdx.org/licenses/ISC.html",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "sunyiran060204",
+      "url": "https://github.com/sunyiran060204"
+    }
+  ],
+  "runtimePlatform": "Apple Silicon (arm64)",
+  "operatingSystem": "macOS 14 or later",
+  "programmingLanguage": [
+    "Swift",
+    "JavaScript",
+    "CSS",
+    "HTML"
+  ],
+  "applicationCategory": "ProductivityApplication",
+  "inLanguage": "zh-Hans",
+  "keywords": [
+    "macos",
+    "markdown-reader",
+    "markdown-editor",
+    "live-preview",
+    "swift",
+    "apple-silicon",
+    "cjk",
+    "katex",
+    "mermaid",
+    "offline-first",
+    "pdf-export",
+    "墨页"
+  ],
+  "buildInstructions": "https://github.com/sunyiran060204/InkPage#build-from-source",
+  "softwareRequirements": "Apple developer command line tools and Node.js 24 to build. No Node.js runtime required after packaging.",
+  "isAccessibleForFree": true
+}

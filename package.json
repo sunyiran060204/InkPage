@@ -1,0 +1,56 @@
+{
+  "name": "inkpage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "InkPage (墨页) is a local Markdown reader and live editor for macOS with CJK typography, KaTeX, Mermaid and PDF export.",
+  "license": "ISC",
+  "author": "sunyiran060204",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sunyiran060204/InkPage.git"
+  },
+  "homepage": "https://github.com/sunyiran060204/InkPage#readme",
+  "bugs": {
+    "url": "https://github.com/sunyiran060204/InkPage/issues"
+  },
+  "keywords": [
+    "macos",
+    "markdown-reader",
+    "markdown-editor",
+    "live-preview",
+    "swift",
+    "apple-silicon",
+    "cjk",
+    "katex",
+    "mermaid",
+    "offline-first",
+    "pdf-export",
+    "墨页"
+  ],
+  "scripts": {
+    "build": "bash build.sh",
+    "test": "bash test.sh"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@codemirror/commands": "6.11.2",
+    "@codemirror/lang-markdown": "6.5.3",
+    "@codemirror/language": "6.13.1",
+    "@codemirror/search": "6.7.3",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.44.5",
+    "@lezer/highlight": "1.2.5",
+    "@lezer/markdown": "1.8.3",
+    "dompurify": "3.5.2",
+    "esbuild": "0.28.2",
+    "highlight.js": "11.13.0",
+    "katex": "0.19.5",
+    "lucide": "1.97.0",
+    "markdown-it": "14.5.0",
+    "markdown-it-footnote": "4.2.0",
+    "markdown-it-mark": "4.0.0",
+    "markdown-it-task-lists": "2.1.1",
+    "markdown-it-texmath": "1.0.0",
+    "mermaid": "11.17.2"
+  }
+}

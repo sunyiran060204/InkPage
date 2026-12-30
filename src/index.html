@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src ink-image: data:; font-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<div id="shell">
+  <aside id="library">
+    <div class="rail">
+      <div id="books"></div>
+      <div id="shelf"></div>
+      <div id="bottom"><button data-act="new" title="新建文稿  ⌘N"><i data-icon="NotebookPen"></i>新建文稿</button><button data-act="refresh" title="刷新列表"><i data-icon="RefreshCw"></i></button></div>
+    </div>
+  </aside>
+  <main>
+    <div id="conflict" hidden>磁盘上的文件已更改。你的修改仍在窗口中。<button data-act="saveAs">另存为…</button></div>
+    <section id="read" tabindex="0"><article id="text" class="prose"></article></section>
+    <section id="edit" hidden></section>
+    <footer><button id="breadcrumb" data-act="toc"></button><div id="metrics"></div><button id="pct" title="回到开头" data-act="top">0%</button><div id="bar"></div></footer>
+    <div id="search" class="panel" hidden>
+      <i data-icon="Search"></i><input id="q" placeholder="查找文稿" aria-label="查找文稿" spellcheck="false"><small id="result"></small>
+      <button title="上一个" data-act="prev"><i data-icon="ChevronUp"></i></button>
+      <button title="下一个" data-act="next"><i data-icon="ChevronDown"></i></button>
+      <button title="关闭" data-act="dismiss"><i data-icon="X"></i></button>
+    </div>
+  </main>
+  <aside id="outline"><div class="rail">
+    <div class="group"><strong>文稿目录</strong><button data-act="toc" title="收起目录"><i data-icon="PanelRightClose"></i></button></div>
+    <nav id="headers"></nav>
+  </div></aside>
+</div>
+<div class="panel" hidden id="style">
+  <div class="panel-title">排版与外观<button data-act="dismiss" title="关闭"><i data-icon="X"></i></button></div>
+  <div id="themes"></div>
+  <div class="setting">字体<select id="face" aria-label="字体"><option value="sans">苹方</option><option value="serif">宋体</option><option value="kai">楷体</option></select></div>
+  <div class="setting">字号<div class="adjust"><button data-act="smaller"><i data-icon="Minus"></i></button><span id="size"></span><button data-act="larger"><i data-icon="Plus"></i></button></div></div>
+  <div class="setting">行距<input id="leading" type="range" min="1.4" max="2.4" step=".05" aria-label="行距"><span id="lh"></span></div>
+  <div class="setting">行宽<select id="width" aria-label="行宽"><option value="600">紧凑</option><option value="738">标准</option><option value="920">宽松</option><option value="2400">铺满</option></select></div>
+  <hr>
+  <label>专注模式 <small>⌥⌘F</small><input id="focus" type="checkbox" switch></label>
+  <label>打字机模式 <small>⇧⌘T</small><input id="typewriter" type="checkbox" switch></label>
+  <button id="restore" data-act="defaults">恢复默认排版</button>
+</div>
+<div class="panel" hidden id="export">
+  <button data-act="pdf"><i data-icon="FileOutput"></i>导出为 PDF…<small>⇧⌘E</small></button>
+  <button data-act="html"><i data-icon="FileCode"></i>导出为 HTML…</button>
+  <button data-act="print"><i data-icon="Printer"></i>打印…<small>⌘P</small></button>
+  <hr>
+  <button data-act="saveAs"><i data-icon="Files"></i>另存为…<small>⇧⌘S</small></button>
+</div>
+<div id="bubble" class="panel" hidden></div>
+<div id="toast" hidden></div>
+<div id="lightbox" hidden><img alt="放大预览"></div>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,25 @@
+# InkPage (墨页, Mòyè)
+
+> Free offline Markdown reader, viewer and live editor for macOS 14+ on Apple Silicon. Simplified Chinese UI. Swift, AppKit, WKWebView and CodeMirror 6. ISC license. 墨页是一款本地 Markdown 阅读器与即时编辑器，适合阅读中文长文、技术文档和编程助手生成的报告。
+
+Open an existing UTF-8 Markdown file for reading and double-click a paragraph to edit. Supports CJK typography, an outline, footnotes, tables, task lists, syntax highlighting, KaTeX math, Mermaid, focus and typewriter modes, standalone HTML and A4 PDF export. No registration, cloud sync, telemetry service, built-in AI model or headless export interface.
+
+## For users
+
+- [Canonical GitHub repository](https://github.com/sunyiran060204/InkPage)
+- [Latest release and checksums](https://github.com/sunyiran060204/InkPage/releases/latest): Ad hoc signed macOS arm64 app, no Apple notarization.
+- [English installation and usage](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/README.md)
+- [中文安装与使用说明](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/README.zh-CN.md)
+- [ISC license](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/LICENSE)
+
+## For coding agents
+
+A local workflow writes a UTF-8 .md file and uses Apple's command `open -a "墨页" "./report.md"` if the user wants the installed GUI opened. Write files atomically. The app polls for disk changes, reloads clean files and warns on conflicting unsaved changes. Remote images are skipped. Use relative image paths under the document directory. File limit is 24 MiB. Inline preview turns off above 550,000 UTF-16 code units.
+
+- [Agent guide](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/AGENTS.md): Source map, build and test commands.
+- [Project metadata](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/codemeta.json): Platform, language, license, source and release URLs.
+- [Native app and bridge](https://github.com/sunyiran060204/InkPage/blob/main/src/main.swift): Window lifecycle, file handling and disk conflicts.
+- [Live editor](https://github.com/sunyiran060204/InkPage/blob/main/src/live.js): CodeMirror decorations and formatting.
+- [Markdown renderer](https://github.com/sunyiran060204/InkPage/blob/main/src/render.js): Local images, math, highlighting and diagrams.
+- [PDF pagination](https://github.com/sunyiran060204/InkPage/blob/main/src/pdf.swift): Layout, page breaks and PDF rendering.
+- [Integration tests](https://github.com/sunyiran060204/InkPage/blob/main/tests.swift): macOS graphical session required.
