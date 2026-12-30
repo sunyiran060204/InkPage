@@ -6,6 +6,8 @@ Open an existing UTF-8 Markdown file for reading and double-click a paragraph to
 
 ## For users
 
+- [墨页中文主页](https://sunyiran060204.github.io/InkPage/)
+- [English product page](https://sunyiran060204.github.io/InkPage/en/)
 - [Canonical GitHub repository](https://github.com/sunyiran060204/InkPage)
 - [Latest release and checksums](https://github.com/sunyiran060204/InkPage/releases/latest): Ad hoc signed macOS arm64 app, no Apple notarization.
 - [English installation and usage](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/README.md)

@@ -4,7 +4,7 @@
 
 <p align="center"><strong>在 Mac 上读一份 Markdown，双击段落就能改。</strong><br>Open a Markdown file to read. Double-click a paragraph to edit it in place.</p>
 
-<p align="center"><a href="README.zh-CN.md">中文说明</a> · <a href="https://github.com/sunyiran060204/InkPage/releases/latest">Download for Mac</a> · <a href="#build-from-source">Build</a> · <a href="llms.txt">AI index</a> · <a href="LICENSE">ISC license</a></p>
+<p align="center"><a href="README.zh-CN.md">中文说明</a> · <a href="https://sunyiran060204.github.io/InkPage/en/">Website</a> · <a href="https://github.com/sunyiran060204/InkPage/releases/latest">Download for Mac</a> · <a href="#build-from-source">Build</a> · <a href="llms.txt">AI index</a> · <a href="LICENSE">ISC license</a></p>
 
 ![InkPage reading a Chinese Markdown travel journal with a chapter outline, footnote, illustration and file sidebar](docs/media/reading.png)
 

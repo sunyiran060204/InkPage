@@ -4,7 +4,7 @@
 
 <p align="center"><strong>打开就读，双击就写。</strong><br>一款为 Mac 上的中文长文、技术文档和研究笔记设计的开源 Markdown 阅读器与编辑器。</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="https://github.com/sunyiran060204/InkPage/releases/latest">下载 Mac 版</a> · <a href="#从源码构建">从源码构建</a> · <a href="llms.txt">AI 检索索引</a> · <a href="LICENSE">ISC 许可证</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="https://sunyiran060204.github.io/InkPage/">项目主页</a> · <a href="https://github.com/sunyiran060204/InkPage/releases/latest">下载 Mac 版</a> · <a href="#从源码构建">从源码构建</a> · <a href="llms.txt">AI 检索索引</a> · <a href="LICENSE">ISC 许可证</a></p>
 
 ![墨页实际阅读界面，左侧是文件，中间显示带脚注和插图的《湖上手记》，右侧是文稿目录](docs/media/reading.png)
 

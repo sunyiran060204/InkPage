@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>墨页 InkPage · Mac 离线 Markdown 阅读器与即时编辑器</title>
+    <meta
+      name="description"
+      content="在 Mac 上阅读和编辑本地 Markdown。双击段落即可修改，支持中文长文排版、KaTeX 公式、Mermaid 图表和 PDF 导出。开源、离线、无需账户。"
+    />
+    <meta name="theme-color" content="#faf9f3" />
+    <meta property="og:title" content="墨页 InkPage · Mac 离线 Markdown 阅读器与即时编辑器" />
+    <meta
+      property="og:description"
+      content="在 Mac 上阅读和编辑本地 Markdown。双击段落即可修改，支持中文长文排版、KaTeX 公式、Mermaid 图表和 PDF 导出。开源、离线、无需账户。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sunyiran060204.github.io/InkPage/" />
+    <meta property="og:image" content="https://sunyiran060204.github.io/InkPage/media/reading.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://sunyiran060204.github.io/InkPage/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://sunyiran060204.github.io/InkPage/" />
+    <link rel="alternate" hreflang="en" href="https://sunyiran060204.github.io/InkPage/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://sunyiran060204.github.io/InkPage/" />
+    <link rel="alternate" type="text/plain" title="LLM index" href="./llms.txt" />
+    <link rel="icon" href="./media/icon.png" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "InkPage",
+        "alternateName": ["墨页", "Mòyè"],
+        "description": "在 Mac 上阅读和编辑本地 Markdown。双击段落即可修改，支持中文长文排版、KaTeX 公式、Mermaid 图表和 PDF 导出。开源、离线、无需账户。",
+        "url": "https://sunyiran060204.github.io/InkPage/",
+        "inLanguage": "zh-Hans",
+        "softwareVersion": "1.0.0",
+        "operatingSystem": "macOS 14 or later",
+        "applicationCategory": "ProductivityApplication",
+        "processorRequirements": "Apple Silicon (arm64)",
+        "image": "https://sunyiran060204.github.io/InkPage/media/icon.png",
+        "screenshot": "https://sunyiran060204.github.io/InkPage/media/reading.png",
+        "downloadUrl": "https://github.com/sunyiran060204/InkPage/releases/download/v1.0.0/InkPage-1.0.0-macOS-arm64.zip",
+        "sameAs": "https://github.com/sunyiran060204/InkPage",
+        "license": "https://spdx.org/licenses/ISC.html",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="wrap">
+      <div class="wordmark">
+        <img src="./media/icon.png" alt="" width="48" height="48" />墨页<span>InkPage</span>
+      </div>
+      <nav aria-label="主导航">
+        <a href="https://github.com/sunyiran060204/InkPage/blob/main/README.zh-CN.md">使用指南</a
+        ><a href="https://github.com/sunyiran060204/InkPage">GitHub</a><a href="./en/" lang="en">English</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>打开就读，双击就写<b>。</b></h1>
+        <p>墨页是一款开源的 Mac Markdown 阅读器与编辑器。<br />读到想改的那一句，双击就能落笔。</p>
+        <div class="actions">
+          <a
+            class="action"
+            href="https://github.com/sunyiran060204/InkPage/releases/download/v1.0.0/InkPage-1.0.0-macOS-arm64.zip"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></svg
+            >下载 Mac 版</a
+          ><a href="#install">安装与校验</a>
+        </div>
+        <div class="small">v1.0.0　·　macOS 14+　·　Apple Silicon</div>
+      </section>
+      <figure class="landscape">
+        <a href="./media/reading.png"
+          ><img
+            width="1200"
+            height="760"
+            class="screen"
+            src="./media/reading.png"
+            alt="墨页的阅读界面，左边是文件，中间是《湖上手记》，右边是文稿目录"
+        /></a>
+      </figure>
+      <div class="description wrap">
+        <section>
+          <h3>找到上次读到的地方</h3>
+          <p>直接打开文件夹，置顶常读的文章。按 <kbd>⇧⌘L</kbd> 展开目录，下次回来，阅读进度还在。</p>
+        </section>
+        <section>
+          <h3>直接在正文里改稿</h3>
+          <p>
+            光标移开，标记就收起。用 <kbd>⌘2</kbd> 进入即时编辑，<kbd>⌘3</kbd> 切到源码。文件始终是普通
+            Markdown。
+          </p>
+        </section>
+        <section>
+          <h3>边生成，边阅读</h3>
+          <p>脚本或编程助手写入文件时，墨页会自动刷新。如果你也在编辑，墨页会提示另存为，保留两个版本。</p>
+        </section>
+      </div>
+      <section class="night">
+        <div class="wrap split">
+          <div class="copy">
+            <h2>读懂一页里的<br />文字、算式和图。</h2>
+            <p>用宋体读长文，换成夜读模式看代码。KaTeX 公式、Mermaid 流程图、脚注和表格都能在本地排版。</p>
+            <p>按 ⇧⌘E 导出 A4 PDF，也可以把图片和公式字体一起保存到独立 HTML。</p>
+          </div>
+          <a href="./media/night.png"
+            ><img src="./media/night.png" width="1200" height="760" alt="夜读模式下的公式、路线图和示例代码"
+          /></a>
+        </div>
+      </section>
+      <section class="wrap download" id="install">
+        <div>
+          <h2>安装墨页</h2>
+          <p>
+            解压
+            <a
+              href="https://github.com/sunyiran060204/InkPage/releases/download/v1.0.0/InkPage-1.0.0-macOS-arm64.zip"
+              >Mac 版 ZIP</a
+            >，将「墨页.app」拖入「应用程序」。首次打开可在侧栏试读《湖上手记》。
+          </p>
+          <p>
+            本地签名，未经 Apple 公证。若系统阻止打开，可按<a
+              href="https://github.com/sunyiran060204/InkPage/blob/main/README.zh-CN.md"
+              >指南</a
+            >从源码构建。 <a href="https://github.com/sunyiran060204/InkPage/releases/tag/v1.0.0">SHA-256</a>
+          </p>
+        </div>
+        <div>
+          <h3>文件留在自己的 Mac 上</h3>
+          <p>
+            无需登录，无订阅。支持 24 MiB 以内的 UTF-8 文稿。远程图片默认不加载，分享 HTML
+            前请检查嵌入的本地图片。
+          </p>
+          <p>
+            <a href="https://github.com/sunyiran060204/InkPage/blob/main/AGENTS.md">开发与 AI 助手指南</a>　<a
+              href="./llms.txt"
+              >llms.txt</a
+            >　<a href="./codemeta.json">CodeMeta</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span
+        >墨页 · InkPage　/　<a href="https://github.com/sunyiran060204/InkPage/blob/main/LICENSE"
+          >ISC</a
+        ></span
+      >
+      <div class="links">
+        <a href="https://github.com/sunyiran060204/InkPage">GitHub</a
+        ><a href="https://github.com/sunyiran060204/InkPage/releases">历史版本</a
+        ><a href="https://github.com/sunyiran060204/InkPage/issues">反馈问题</a>
+      </div>
+    </footer>
+  </body>
+</html>

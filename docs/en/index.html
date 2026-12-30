@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>InkPage · Offline Markdown reader and live editor for macOS</title>
+    <meta
+      name="description"
+      content="Read local Markdown on macOS. Double-click a paragraph to edit. InkPage supports CJK typography, KaTeX, Mermaid and PDF export. Free, open source and offline."
+    />
+    <meta name="theme-color" content="#faf9f3" />
+    <meta property="og:title" content="InkPage · Offline Markdown reader and live editor for macOS" />
+    <meta
+      property="og:description"
+      content="Read local Markdown on macOS. Double-click a paragraph to edit. InkPage supports CJK typography, KaTeX, Mermaid and PDF export. Free, open source and offline."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sunyiran060204.github.io/InkPage/en/" />
+    <meta property="og:image" content="https://sunyiran060204.github.io/InkPage/media/reading.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://sunyiran060204.github.io/InkPage/en/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://sunyiran060204.github.io/InkPage/" />
+    <link rel="alternate" hreflang="en" href="https://sunyiran060204.github.io/InkPage/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://sunyiran060204.github.io/InkPage/" />
+    <link rel="alternate" type="text/plain" title="LLM index" href="../llms.txt" />
+    <link rel="icon" href="../media/icon.png" />
+    <link rel="stylesheet" href="../style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "InkPage",
+        "alternateName": ["墨页", "Mòyè"],
+        "description": "Read local Markdown on macOS. Double-click a paragraph to edit. InkPage supports CJK typography, KaTeX, Mermaid and PDF export. Free, open source and offline.",
+        "url": "https://sunyiran060204.github.io/InkPage/en/",
+        "inLanguage": "zh-Hans",
+        "softwareVersion": "1.0.0",
+        "operatingSystem": "macOS 14 or later",
+        "applicationCategory": "ProductivityApplication",
+        "processorRequirements": "Apple Silicon (arm64)",
+        "image": "https://sunyiran060204.github.io/InkPage/media/icon.png",
+        "screenshot": "https://sunyiran060204.github.io/InkPage/media/reading.png",
+        "downloadUrl": "https://github.com/sunyiran060204/InkPage/releases/download/v1.0.0/InkPage-1.0.0-macOS-arm64.zip",
+        "sameAs": "https://github.com/sunyiran060204/InkPage",
+        "license": "https://spdx.org/licenses/ISC.html",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="wrap">
+      <div class="wordmark">
+        <img src="../media/icon.png" alt="" width="48" height="48" />InkPage<span>墨页</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="https://github.com/sunyiran060204/InkPage#readme">Guide</a
+        ><a href="https://github.com/sunyiran060204/InkPage">GitHub</a><a href="../" lang="zh-Hans">中文</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Read first. Edit in place<b>.</b></h1>
+        <p>
+          An open-source Markdown reader and editor for Mac. Double-click a paragraph to write, then move on
+          to see it typeset.
+        </p>
+        <div class="actions">
+          <a
+            class="action"
+            href="https://github.com/sunyiran060204/InkPage/releases/download/v1.0.0/InkPage-1.0.0-macOS-arm64.zip"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></svg
+            >Download for Mac</a
+          ><a href="#install">Installation</a>
+        </div>
+        <div class="small">v1.0.0　·　macOS 14+　·　Apple Silicon</div>
+      </section>
+      <figure class="landscape">
+        <a href="../media/reading.png"
+          ><img
+            width="1200"
+            height="760"
+            class="screen"
+            src="../media/reading.png"
+            alt="Reading a Chinese travel journal with a file browser and chapter outline in InkPage"
+        /></a>
+      </figure>
+      <div class="description wrap">
+        <section>
+          <h3>Pick up where you left off</h3>
+          <p>
+            Pin a local file or open a whole folder. Press <kbd>⇧⌘L</kbd> for the outline. InkPage remembers
+            your reading position.
+          </p>
+        </section>
+        <section>
+          <h3>Keep the text in view</h3>
+          <p>
+            Move off a line to hide its markup. Use <kbd>⌘2</kbd> to edit in place or <kbd>⌘3</kbd> to see the
+            Markdown source. Save with <kbd>⌘S</kbd>.
+          </p>
+        </section>
+        <section>
+          <h3>Follow an agent’s draft</h3>
+          <p>
+            When a tool updates the file, clean documents refresh automatically. Unsaved edits trigger a
+            warning so you can keep both versions.
+          </p>
+        </section>
+      </div>
+      <section class="night">
+        <div class="wrap split">
+          <div class="copy">
+            <h2>From a footnote to a flowchart.</h2>
+            <p>
+              Switch to Songti for a long essay or a dark theme for code. KaTeX math, Mermaid diagrams, tables
+              and footnotes render offline.
+            </p>
+            <p>
+              Press ⇧⌘E to export an A4 PDF, or share an HTML file with local images and math fonts included.
+            </p>
+          </div>
+          <a href="../media/night.png"
+            ><img
+              src="../media/night.png"
+              width="1200"
+              height="760"
+              alt="Equation, route diagram and code in night mode"
+          /></a>
+        </div>
+      </section>
+      <section class="wrap download" id="install">
+        <div>
+          <h2>Install InkPage</h2>
+          <p>
+            Unzip the
+            <a
+              href="https://github.com/sunyiran060204/InkPage/releases/download/v1.0.0/InkPage-1.0.0-macOS-arm64.zip"
+              >Mac archive</a
+            >
+            and move 墨页.app to Applications. Open 湖上手记 in the sidebar to explore the sample.
+          </p>
+          <p>
+            The app is ad hoc signed and has no Apple notarization. If macOS blocks the download,
+            <a href="https://github.com/sunyiran060204/InkPage#readme">build from source</a>.
+            <a href="https://github.com/sunyiran060204/InkPage/releases/tag/v1.0.0">SHA-256</a>
+          </p>
+        </div>
+        <div>
+          <h3>Your files stay on your Mac</h3>
+          <p>
+            No account or subscription. The interface is in Simplified Chinese. Open UTF-8 files up to 24 MiB.
+            Remote images are skipped. Review embedded local images before sharing HTML.
+          </p>
+          <p>
+            <a href="https://github.com/sunyiran060204/InkPage/blob/main/AGENTS.md"
+              >Developer and agent guide</a
+            >　<a href="../llms.txt">llms.txt</a>　<a href="../codemeta.json">CodeMeta</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span
+        >墨页 · InkPage　/　<a href="https://github.com/sunyiran060204/InkPage/blob/main/LICENSE"
+          >ISC</a
+        ></span
+      >
+      <div class="links">
+        <a href="https://github.com/sunyiran060204/InkPage">GitHub</a
+        ><a href="https://github.com/sunyiran060204/InkPage/releases">Releases</a
+        ><a href="https://github.com/sunyiran060204/InkPage/issues">Issues</a>
+      </div>
+    </footer>
+  </body>
+</html>
