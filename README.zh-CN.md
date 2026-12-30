@@ -2,9 +2,9 @@
 
 <h1 align="center">墨页 · InkPage</h1>
 
-<p align="center"><strong>打开就读，双击就写。</strong><br>一款为 Mac 上的中文长文、技术文档和研究笔记设计的开源 Markdown 阅读器与编辑器。</p>
+<p align="center"><strong>打开就读，双击就写。</strong><br>一款为 Mac 上的中文长文、技术文档和研究笔记设计的 Markdown 阅读器与编辑器。</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="https://sunyiran060204.github.io/InkPage/">项目主页</a> · <a href="https://github.com/sunyiran060204/InkPage/releases/latest">下载 Mac 版</a> · <a href="#从源码构建">从源码构建</a> · <a href="llms.txt">AI 检索索引</a> · <a href="LICENSE">ISC 许可证</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="https://sunyiran060204.github.io/InkPage/">项目主页</a> · <a href="https://github.com/sunyiran060204/InkPage/releases/latest">下载 Mac 版</a> · <a href="#从源码构建">从源码构建</a> · <a href="llms.txt">AI 检索索引</a> · <a href="LICENSE">MITNC-1.0 许可证</a></p>
 
 ![墨页实际阅读界面，左侧是文件，中间显示带脚注和插图的《湖上手记》，右侧是文稿目录](docs/media/reading.png)
 
@@ -70,4 +70,10 @@ open "build/墨页.app"
 - 图片请使用文稿所在目录或子目录内的相对路径。远程图片默认不加载，内嵌 HTML 按文字处理。最近使用的路径、阅读进度和偏好保存在本机。
 - 导出的 HTML 会嵌入本地图片及所需数学字体。分享前请确认图片内容。部分 Mermaid 指令会保留为源码，超宽表格和公式请检查 PDF 分页。
 
-[参与开发](CONTRIBUTING.md) · [第三方组件](THIRD_PARTY.md) · [反馈问题](https://github.com/sunyiran060204/InkPage/issues/new) · [ISC 开源许可证](LICENSE)
+## 许可范围
+
+墨页采用 [MIT + No Claude（MITNC-1.0）](LICENSE)，源码公开可查。除 Anthropic 等第 2 条列明的主体外，使用者遵守许可条款即可使用、修改和商用，包括销售副本。独立用户出于自身目的、并非为 Anthropic 服务时，可以自行选择工具。
+
+复制全部或实质部分时，须保留版权声明、授权声明和第 2 条。再分发、再许可和衍生作品也须遵守第 2 条。第三方组件各自沿用原许可。
+
+[参与开发](CONTRIBUTING.md) · [第三方组件](THIRD_PARTY.md) · [反馈问题](https://github.com/sunyiran060204/InkPage/issues/new)

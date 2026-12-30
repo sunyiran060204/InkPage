@@ -1,6 +1,6 @@
 # Third-party components
 
-InkPage's original source, bundled examples and illustrations use the [ISC license](LICENSE). The packages below retain their own licenses. The release bundle includes license texts in `Contents/Resources/Notices.txt`. Exact versions and registry integrity values are in [package-lock.json](package-lock.json).
+InkPage's original source, bundled examples and illustrations use the [MIT + No Claude license (MITNC-1.0)](LICENSE). The packages below retain their own licenses. The release bundle includes license texts in `Contents/Resources/Notices.txt`. Exact versions and registry integrity values are in [package-lock.json](package-lock.json).
 
 | Component | Role | License |
 | --- | --- | --- |

@@ -4,11 +4,11 @@
 
 <p align="center"><strong>在 Mac 上读一份 Markdown，双击段落就能改。</strong><br>Open a Markdown file to read. Double-click a paragraph to edit it in place.</p>
 
-<p align="center"><a href="README.zh-CN.md">中文说明</a> · <a href="https://sunyiran060204.github.io/InkPage/en/">Website</a> · <a href="https://github.com/sunyiran060204/InkPage/releases/latest">Download for Mac</a> · <a href="#build-from-source">Build</a> · <a href="llms.txt">AI index</a> · <a href="LICENSE">ISC license</a></p>
+<p align="center"><a href="README.zh-CN.md">中文说明</a> · <a href="https://sunyiran060204.github.io/InkPage/en/">Website</a> · <a href="https://github.com/sunyiran060204/InkPage/releases/latest">Download for Mac</a> · <a href="#build-from-source">Build</a> · <a href="llms.txt">AI index</a> · <a href="LICENSE">MITNC-1.0 license</a></p>
 
 ![InkPage reading a Chinese Markdown travel journal with a chapter outline, footnote, illustration and file sidebar](docs/media/reading.png)
 
-InkPage (墨页, Mòyè) is a free, open-source **offline Markdown reader and editor for macOS**. It opens ordinary UTF-8 files where they already live. Read a paper, review an agent's draft, or edit a README without importing a library or signing in.
+InkPage (墨页, Mòyè) is a free, source-available **offline Markdown reader and editor for macOS**. It opens ordinary UTF-8 files where they already live. Read a paper, review an agent's draft, or edit a README without importing a library or signing in.
 
 **Apple Silicon · macOS 14+ · Simplified Chinese interface · Local files**
 
@@ -71,4 +71,10 @@ Run `npm test` from a graphical macOS session. An isolated test app opens a samp
 
 ## Project
 
-Swift, AppKit and WKWebView host a local document surface built with CodeMirror 6, Lezer, markdown-it, KaTeX, Mermaid, DOMPurify, highlight.js and Lucide. [Third-party notices](THIRD_PARTY.md) · [Report a reproducible issue](https://github.com/sunyiran060204/InkPage/issues/new) · [ISC license](LICENSE)
+Swift, AppKit and WKWebView host a local document surface built with CodeMirror 6, Lezer, markdown-it, KaTeX, Mermaid, DOMPurify, highlight.js and Lucide. [Third-party notices](THIRD_PARTY.md) · [Report a reproducible issue](https://github.com/sunyiran060204/InkPage/issues/new)
+
+## License
+
+InkPage is distributed under [MIT + No Claude (MITNC-1.0)](LICENSE). You may use, modify and sell copies if you comply with the license. Section 2 excludes Anthropic and the other parties it defines. Independent users may choose their own tools for their own non-Anthropic purposes.
+
+Keep the copyright notice, permission notice and Section 2 with all copies or substantial portions. Section 2 also applies to redistribution, sublicenses and derivative works. [Third-party components](THIRD_PARTY.md) retain their own licenses.

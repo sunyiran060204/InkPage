@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "InkPage (墨页) is a local Markdown reader and live editor for macOS with CJK typography, KaTeX, Mermaid and PDF export.",
-  "license": "ISC",
+  "license": "SEE LICENSE IN LICENSE",
+  "x-license-id": "LicenseRef-MITNC-1.0",
   "author": "sunyiran060204",
   "repository": {
     "type": "git",

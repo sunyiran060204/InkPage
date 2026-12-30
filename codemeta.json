@@ -13,7 +13,7 @@
   "url": "https://sunyiran060204.github.io/InkPage/",
   "downloadUrl": "https://github.com/sunyiran060204/InkPage/releases/latest",
   "issueTracker": "https://github.com/sunyiran060204/InkPage/issues",
-  "license": "https://spdx.org/licenses/ISC.html",
+  "license": "https://github.com/sunyiran060204/InkPage/blob/v1.0.0/LICENSE",
   "author": [
     {
       "@type": "Person",
@@ -43,6 +43,7 @@
     "mermaid",
     "offline-first",
     "pdf-export",
+    "MITNC-1.0",
     "墨页"
   ],
   "buildInstructions": "https://github.com/sunyiran060204/InkPage#build-from-source",

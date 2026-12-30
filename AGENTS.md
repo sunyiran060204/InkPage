@@ -2,6 +2,8 @@
 
 InkPage is an offline Markdown reader and live editor for Apple Silicon Macs. The UI and built-in samples are in Simplified Chinese. The working document is always Markdown text. The desktop app has no model provider, sync server, command-line export tool or plugin host.
 
+InkPage is source-available under [MIT + No Claude (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and other defined parties. Preserve the copyright and permission notices, Section 2 and [third-party notices](THIRD_PARTY.md) when packaging a build.
+
 ## Start here
 
 - For a product overview, read [README.md](README.md) or [README.zh-CN.md](README.zh-CN.md).

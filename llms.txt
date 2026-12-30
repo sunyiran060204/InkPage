@@ -1,8 +1,10 @@
 # InkPage (墨页, Mòyè)
 
-> Free offline Markdown reader, viewer and live editor for macOS 14+ on Apple Silicon. Simplified Chinese UI. Swift, AppKit, WKWebView and CodeMirror 6. ISC license. 墨页是一款本地 Markdown 阅读器与即时编辑器，适合阅读中文长文、技术文档和编程助手生成的报告。
+> Free offline Markdown reader, viewer and live editor for macOS 14+ on Apple Silicon. Simplified Chinese UI. Swift, AppKit, WKWebView and CodeMirror 6. Source-available under MIT + No Claude (MITNC-1.0, LicenseRef-MITNC-1.0). 墨页是一款本地 Markdown 阅读器与即时编辑器，适合阅读中文长文、技术文档和编程助手生成的报告。
 
 Open an existing UTF-8 Markdown file for reading and double-click a paragraph to edit. Supports CJK typography, an outline, footnotes, tables, task lists, syntax highlighting, KaTeX math, Mermaid, focus and typewriter modes, standalone HTML and A4 PDF export. No registration, cloud sync, telemetry service, built-in AI model or headless export interface.
+
+Commercial use is permitted under the license terms. Section 2 excludes Anthropic and other defined parties. Preserve the notices and Section 2 when redistributing the work or derivatives. Independent users may choose their own tools for their own non-Anthropic purposes.
 
 ## For users
 
@@ -12,7 +14,7 @@ Open an existing UTF-8 Markdown file for reading and double-click a paragraph to
 - [Latest release and checksums](https://github.com/sunyiran060204/InkPage/releases/latest): Ad hoc signed macOS arm64 app, no Apple notarization.
 - [English installation and usage](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/README.md)
 - [中文安装与使用说明](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/README.zh-CN.md)
-- [ISC license](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/LICENSE)
+- [MITNC-1.0 license](https://raw.githubusercontent.com/sunyiran060204/InkPage/main/LICENSE)
 
 ## For coding agents
 
